@@ -16,7 +16,7 @@ pipeline {
         REMOTE_HOST = "172.31.40.52"               // 원격(spring) 서버 프라이빗 IP  ← 본인 값으로 수정
 
         REMOTE_DIR = "/home/ec2-user/deploy"       // 원격 서버 배포 경로
-        SSH_CREDENTIALS_ID = "e365c3f6-3d96-4647-923c-a58e121b99f7" // ← 본인 Credentials ID로 수정
+        SSH_CREDENTIALS_ID = "97df4015-d23b-4b42-b6ef-18d8bd946386" // ← 본인 Credentials ID로 수정
     }
 
     stages {
